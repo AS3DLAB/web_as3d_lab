@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="AS3D Lab — Impresión 3D. Taller de fabricación aditiva: imprimimos tus piezas en PLA y PETG con boquilla de 0.4 mm. Formatos .STL y .3MF."
+  />
+  <title>AS3D Lab — IMPRESIÓN 3D</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+  <!-- ======================= NAVBAR ======================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" data-brand-logo="light" aria-label="AS3D Lab — IMPRESIÓN 3D"></a>
+
+      <nav class="navbar__enlaces" id="navbar-enlaces" aria-label="Navegación principal">
+        <a href="#trabajos">Trabajos</a>
+        <a href="#materiales">Materiales</a>
+        <a href="#guia">Guía</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#cotizador" class="navbar__cotizar">Cotizar</a>
+      </nav>
+
+      <button
+        class="navbar__toggle"
+        id="navbar-toggle"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="navbar-enlaces"
+      >
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" id="inicio">
+      <div class="container hero__rejilla">
+        <div class="hero__contenido">
+          <p class="hero__etiqueta">Fabricación aditiva · Taller de impresión 3D</p>
+          <h1 class="hero__titulo">
+            Piezas impresas en 3D, de tu modelo a la <em>mesa de trabajo</em>.
+          </h1>
+          <p class="hero__texto">
+            Imprimimos en PLA y PETG con boquilla de 0.4&nbsp;mm. Envía tu archivo
+            <code>.STL</code> o <code>.3MF</code>, o cuéntanos qué pieza necesitas:
+            te cotizamos por peso, material y tiempo real de impresión.
+          </p>
+          <div class="hero__acciones">
+            <a href="#cotizador" class="btn btn--primario">Solicitar cotización</a>
+            <a href="#materiales" class="enlace-tecnico">
+              Materiales y tolerancias
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__panel">
+          <dl class="ficha-tecnica">
+            <div class="ficha-tecnica__cabecera">
+              <span>Ficha de taller</span>
+              <span class="estado">Extrusor · 210 °C</span>
+            </div>
+            <div class="ficha-tecnica__cuerpo">
+              <div class="ficha-tecnica__fila">
+                <dt>Boquilla estándar</dt>
+                <dd>0.4 mm</dd>
+              </div>
+              <div class="ficha-tecnica__fila">
+                <dt>Materiales</dt>
+                <dd>PLA / PETG</dd>
+              </div>
+              <div class="ficha-tecnica__fila">
+                <dt>Formatos</dt>
+                <dd>.STL / .3MF</dd>
+              </div>
+              <div class="ficha-tecnica__fila">
+                <dt>Precisión de capa</dt>
+                <dd>0.12 – 0.28 mm</dd>
+              </div>
+            </div>
+          </dl>
+
+          <div class="hero__foto">
+            <img src="./assets/img/imagenes_impresiones.png" alt="soporte cascos porta llaveros impresión 3d">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= TRABAJOS ======================= -->
+    <section class="section" id="trabajos">
+      <div class="container">
+        <div class="section__cabecera">
+          <div class="section__izq">
+            <span class="section__etiqueta">Tipos de trabajo</span>
+            <h2 class="section__titulo">Qué imprimimos</h2>
+          </div>
+          <p class="section__texto">
+            Trabajamos por encargo, sin mínimos absurdos. Cuéntanos la pieza y
+            acordamos material, acabado y entrega.
+          </p>
+        </div>
+
+        <div class="lista-tecnica">
+          <article class="lista-tecnica__fila">
+            <span class="lista-tecnica__num">01</span>
+            <div class="lista-tecnica__cuerpo">
+              <h3>Piezas personalizadas</h3>
+              <p>
+                Llaveros, portallaves, decoración y regalos con nombres, textos
+                o formas a medida.
+              </p>
+            </div>
+            <p class="lista-tecnica__ejemplos">
+              <span>Ejemplos:</span> llavero villa, portallaves hogar,
+              estrellas portavelas.
+            </p>
+          </article>
+
+          <article class="lista-tecnica__fila">
+            <span class="lista-tecnica__num">02</span>
+            <div class="lista-tecnica__cuerpo">
+              <h3>Prototipos y repuestos</h3>
+              <p>
+                Validamos ideas antes de producir o reponemos piezas funcionales
+                que ya no se consiguen.
+              </p>
+            </div>
+            <p class="lista-tecnica__ejemplos">
+              <span>Ejemplos:</span> tapa Nintendo DSi, soporte de bebedero,
+              porta cascos.
+            </p>
+          </article>
+
+          <article class="lista-tecnica__fila">
+            <span class="lista-tecnica__num">03</span>
+            <div class="lista-tecnica__cuerpo">
+              <h3>Producción en lote corto</h3>
+              <p>
+                Series pequeñas y ajustes de diseño: textos, relieves y grabados
+                sobre tus propios modelos.
+              </p>
+            </div>
+            <p class="lista-tecnica__ejemplos">
+              <span>Ejemplos:</span> pesebre, soporte celular, lote de piezas
+              idénticas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= MATERIALES ======================= -->
+    <section class="section" id="materiales">
+      <div class="container">
+        <div class="section__cabecera">
+          <div class="section__izq">
+            <span class="section__etiqueta">Especificaciones</span>
+            <h2 class="section__titulo">Materiales y tolerancias</h2>
+          </div>
+          <p class="section__texto">
+            Elegimos el filamento según el uso que vaya a tener la pieza. PLA
+            para acabado y detalle; PETG para resistencia y calor.
+          </p>
+        </div>
+
+        <div class="materiales__grid">
+          <div class="tabla-contenedor">
+            <table class="tabla">
+              <thead>
+                <tr>
+                  <th>Característica</th>
+                  <th>PLA</th>
+                  <th>PETG</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Uso ideal</td>
+                  <td>Decoración, regalos y prototipos visuales.</td>
+                  <td>Piezas funcionales, repuestos y montajes.</td>
+                </tr>
+                <tr>
+                  <td>Resistencia</td>
+                  <td>Media: rígido, menos tolerante al impacto.</td>
+                  <td>Alta: flexible y resistente al impacto.</td>
+                </tr>
+                <tr>
+                  <td>Acabado</td>
+                  <td>Superficie suave y gran definición de detalle.</td>
+                  <td>Acabado resistente, semi-brillante.</td>
+                </tr>
+                <tr>
+                  <td>Resistencia térmica</td>
+                  <td>Media (se deforma cerca de 55–60 °C).</td>
+                  <td>Alta (soporta hasta ~75–80 °C).</td>
+                </tr>
+                <tr>
+                  <td>Espesor mínimo de textos / relieves</td>
+                  <td class="valor-num">0.8 mm</td>
+                  <td class="valor-num">0.8 mm</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="materiales__notas">
+            <div class="nota-tecnica">
+              <span class="nota-tecnica__valor">0.4 mm</span>
+              <span class="nota-tecnica__etiqueta">Boquilla estándar</span>
+            </div>
+            <div class="nota-tecnica">
+              <span class="nota-tecnica__valor">0.12 – 0.28 mm</span>
+              <span class="nota-tecnica__etiqueta">Precisión de capa</span>
+            </div>
+            <div class="nota-tecnica">
+              <span class="nota-tecnica__valor">0.4 – 0.6 mm</span>
+              <span class="nota-tecnica__etiqueta">Relieve de marcas y grabados</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= COTIZADOR ======================= -->
+    <section class="section" id="cotizador">
+      <div class="container">
+        <div class="section__cabecera">
+          <div class="section__izq">
+            <span class="section__etiqueta">Cotización directa</span>
+            <h2 class="section__titulo">Solicitar presupuesto</h2>
+          </div>
+          <p class="section__texto">
+            Completa lo básico y te enviamos el resumen por WhatsApp con un
+            estimado de costo calculado en el taller.
+          </p>
+        </div>
+
+        <div class="cotizador__grid">
+          <form class="formulario" id="form-cotizador">
+            <div class="formulario__cabecera">
+              <span>Datos del encargo</span>
+            </div>
+            <div class="formulario__cuerpo">
+              <div class="formulario__campo">
+                <label>Material</label>
+                <div class="segmento">
+                  <input type="radio" name="material" id="material-pla" value="PLA" checked />
+                  <label for="material-pla">PLA</label>
+                  <input type="radio" name="material" id="material-petg" value="PETG" />
+                  <label for="material-petg">PETG</label>
+                </div>
+              </div>
+
+              <div class="formulario__fila">
+                <div class="formulario__campo">
+                  <label for="tipo-pieza">Tipo de pieza</label>
+                  <select class="formulario__control" id="tipo-pieza" required>
+                    <option value="llavero">Llavero / pieza pequeña</option>
+                    <option value="decoracion">Decoración / portavelas</option>
+                    <option value="portallaves">Portallaves / organizador</option>
+                    <option value="repuesto">Repuesto / pieza funcional</option>
+                    <option value="prototipo">Prototipo / pieza media</option>
+                    <option value="personalizado">Proyecto personalizado</option>
+                  </select>
+                </div>
+                <div class="formulario__campo">
+                  <label for="cantidad">Cantidad</label>
+                  <input class="formulario__control" id="cantidad" type="number" min="1" value="1" />
+                </div>
+              </div>
+
+              <div class="formulario__campo">
+                <label for="color">Color / acabado</label>
+                <input class="formulario__control" id="color" type="text" placeholder="Ej.: negro mate, azul cian…" />
+              </div>
+
+              <div class="formulario__campo">
+                <label>¿Ya tienes el modelo?</label>
+                <div class="radio-grupo">
+                  <div class="radio-opcion">
+                    <input type="radio" name="archivo" id="archivo-si" value="si" checked />
+                    <label for="archivo-si">Tengo archivo .STL / .3MF</label>
+                  </div>
+                  <div class="radio-opcion">
+                    <input type="radio" name="archivo" id="archivo-no" value="no" />
+                    <label for="archivo-no">Necesito personalización</label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="formulario__campo">
+                <label for="descripcion">Descripción o enlace del modelo</label>
+                <textarea
+                  class="formulario__control formulario__control--area"
+                  id="descripcion"
+                  placeholder="Describe la pieza o pega el enlace a tu archivo…"
+                ></textarea>
+              </div>
+
+              <details class="detalles">
+                <summary>Parámetros de cálculo (opcional)</summary>
+                <div class="formulario__fila">
+                  <div class="formulario__campo">
+                    <label for="gramos">Peso aprox. <small>(g)</small></label>
+                    <input class="formulario__control" id="gramos" type="number" min="0" step="0.5" value="7" />
+                  </div>
+                  <div class="formulario__campo">
+                    <label for="horas">Tiempo de impresión <small>(h)</small></label>
+                    <input class="formulario__control" id="horas" type="number" min="0" step="0.5" value="1" />
+                  </div>
+                </div>
+              </details>
+
+              <button class="btn btn--negro btn--bloque" type="submit">
+                Enviar solicitud por WhatsApp
+              </button>
+            </div>
+          </form>
+
+          <aside class="resultado" id="resultado" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= GUÍA / FAQ ======================= -->
+    <section class="section" id="guia">
+      <div class="container">
+        <div class="section__cabecera">
+          <div class="section__izq">
+            <span class="section__etiqueta">Guía de archivos</span>
+            <h2 class="section__titulo">Preguntas frecuentes</h2>
+          </div>
+          <p class="section__texto">
+            Lo que conviene saber antes de mandar un modelo a imprimir.
+          </p>
+        </div>
+
+        <div class="faq__lista">
+          <details class="faq__item">
+            <summary>¿Qué formatos de archivo aceptan?</summary>
+            <div class="faq__cuerpo">
+              Aceptamos <code>.STL</code> y <code>.3MF</code>. Si tienes otro
+              formato (OBJ, STEP, etc.) o solo una idea, escríbenos y lo
+              evaluamos.
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary>¿Cómo preparo textos o relieves para que salgan bien?</summary>
+            <div class="faq__cuerpo">
+              Usa un grosor mínimo de trazo de <strong>0.8 mm</strong> y un
+              relieve o profundidad de <strong>0.4 a 0.6 mm</strong>. Con una
+              boquilla de 0.4 mm, por debajo de esas medidas las marcas pierden
+              definición.
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary>¿Cuánto tardan en entregar una pieza?</summary>
+            <div class="faq__cuerpo">
+              Depende del tamaño y la complejidad. Las piezas pequeñas suelen
+              estar listas en 1 a 3 días; los proyectos grandes o personalizados
+              toman más. Confirmamos fecha con la cotización.
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary>¿Qué material elijo: PLA o PETG?</summary>
+            <div class="faq__cuerpo">
+              Para decoración, regalos y piezas sin exigencia térmica ni
+              mecánica, <strong>PLA</strong>. Si la pieza va a soportar calor,
+              impacto o uso continuo, <strong>PETG</strong>.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= FOOTER / CONTACTO ======================= -->
+    <footer class="footer" id="contacto">
+      <div class="container">
+        <div class="footer__superior">
+          <div>
+            <a href="#inicio" data-brand-logo="negative" aria-label="AS3D Lab — IMPRESIÓN 3D"></a>
+            <p class="footer__descripcion">
+              Taller de impresión 3D. Transformamos modelos digitales en piezas
+              físicas personalizadas, funcionales y de alta calidad.
+            </p>
+          </div>
+
+          <div class="footer__bloque">
+            <div>
+              <h3 class="footer__titulo">Navegación</h3>
+              <ul class="footer__enlaces">
+                <li><a href="#trabajos">Trabajos</a></li>
+                <li><a href="#materiales">Materiales</a></li>
+                <li><a href="#guia">Guía</a></li>
+                <li><a href="#cotizador">Cotizar</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="footer__titulo">Contacto</h3>
+              <div class="footer__contacto">
+                <a id="correo-link" href="mailto:3dlab.as@gmail.com">jailernarvaez1999@gmail.com</a>
+                <a id="whatsapp-link" href="https://wa.me/573192219886" target="_blank" rel="noopener">+57 319 221 9886</a>
+                <span id="ubicacion-texto">Colombia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__inferior">
+          <span>© <span id="anio"></span> <span class="marca-nombre">AS3D LAB — IMPRESIÓN 3D</span></span>
+          <span>Fabricación aditiva · PLA / PETG</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/brand.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/cotizador.js"></script>
+</body>
+</html>

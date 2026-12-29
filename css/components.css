@@ -1,0 +1,631 @@
+/* =========================================================
+   AS3D Lab — IMPRESIÓN 3D
+   components.css — Navbar, BrandLogo, botones, enlaces,
+   listas técnicas y footer
+   ========================================================= */
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 100;
+  background-color: var(--fondo);
+  border-bottom: 1px solid var(--borde-fuerte);
+}
+
+.navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  gap: 24px;
+}
+
+.navbar__enlaces {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.navbar__enlaces a {
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  color: var(--texto-suave);
+  transition: color var(--transicion);
+}
+
+.navbar__enlaces a:hover {
+  color: var(--cian);
+}
+
+.navbar__enlaces a.navbar__cotizar {
+  color: var(--cian);
+}
+
+.navbar__enlaces a.navbar__cotizar:hover {
+  color: var(--negro);
+}
+
+.navbar__toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+}
+
+.navbar__toggle span,
+.navbar__toggle span::before,
+.navbar__toggle span::after {
+  display: block;
+  width: 20px;
+  height: 1.5px;
+  background-color: var(--texto);
+  position: relative;
+  transition: all var(--transicion);
+}
+
+.navbar__toggle span::before,
+.navbar__toggle span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.navbar__toggle span::before {
+  top: -6px;
+}
+
+.navbar__toggle span::after {
+  top: 6px;
+}
+
+.navbar__toggle.abierto span {
+  background-color: transparent;
+}
+
+.navbar__toggle.abierto span::before {
+  top: 0;
+  transform: rotate(45deg);
+}
+
+.navbar__toggle.abierto span::after {
+  top: 0;
+  transform: rotate(-45deg);
+}
+
+/* ---------- BrandLogo ---------- */
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.brand-logo__marca {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 74px;
+  height: 74px;
+  flex-shrink: 0;
+}
+
+.brand-logo__marca img,
+.brand-logo__marca svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-logo__texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.brand-logo__nombre {
+  font-family: var(--fuente-titulo);
+  font-weight: 700;
+  font-size: 1.12rem;
+  letter-spacing: -0.01em;
+  color: var(--texto);
+}
+
+.brand-logo__nombre span {
+  color: var(--cian);
+}
+
+.brand-logo__descriptor {
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  font-size: 0.56rem;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+}
+
+/* Variante negativa (sobre fondo oscuro) */
+.brand-logo--negative .brand-logo__nombre {
+  color: var(--blanco-humo);
+}
+
+.brand-logo--negative .brand-logo__descriptor {
+  color: var(--texto-oscuro-suave);
+}
+
+.brand-logo--negative .brand-logo__nombre span {
+  color: var(--cian);
+}
+
+/* Logo más grande en el footer */
+.footer .brand-logo__marca {
+  width: 56px;
+  height: 56px;
+}
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  padding: 13px 22px;
+  border-radius: var(--radio);
+  border: 1px solid transparent;
+  transition: background-color var(--transicion), color var(--transicion),
+    border-color var(--transicion);
+  white-space: nowrap;
+}
+
+.btn--primario {
+  background-color: var(--cian);
+  color: #FFFFFF;
+  border-color: var(--cian);
+}
+
+.btn--primario:hover {
+  background-color: var(--negro);
+  border-color: var(--negro);
+  color: var(--blanco-humo);
+}
+
+.btn--negro {
+  background-color: var(--negro);
+  color: var(--blanco-humo);
+  border-color: var(--negro);
+}
+
+.btn--negro:hover {
+  background-color: var(--cian);
+  border-color: var(--cian);
+  color: #FFFFFF;
+}
+
+.btn--contorno {
+  background-color: transparent;
+  color: var(--texto);
+  border-color: var(--borde-fuerte);
+}
+
+.btn--contorno:hover {
+  border-color: var(--cian);
+  color: var(--cian);
+}
+
+.btn--bloque {
+  width: 100%;
+}
+
+.btn--sm {
+  padding: 10px 16px;
+  font-size: 0.78rem;
+}
+
+.btn .btn__flecha {
+  transition: transform var(--transicion);
+}
+
+.btn:hover .btn__flecha {
+  transform: translateX(2px);
+}
+
+/* ---------- Enlace técnico con flecha ---------- */
+.enlace-tecnico {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: var(--texto);
+  padding: 13px 0;
+  transition: color var(--transicion);
+}
+
+.enlace-tecnico svg {
+  transition: transform var(--transicion);
+}
+
+.enlace-tecnico:hover {
+  color: var(--cian);
+}
+
+.enlace-tecnico:hover svg {
+  transform: translateX(2px);
+}
+
+/* ---------- Lista técnica numerada ---------- */
+.lista-tecnica {
+  border-top: 1px solid var(--borde-fuerte);
+}
+
+.lista-tecnica__fila {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  padding-block: 26px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.lista-tecnica__num {
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  color: var(--grafito);
+  font-variant-numeric: tabular-nums;
+}
+
+.lista-tecnica__cuerpo h3 {
+  margin-bottom: 6px;
+}
+
+.lista-tecnica__cuerpo p {
+  font-size: 0.9rem;
+}
+
+.lista-tecnica__ejemplos {
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: var(--grafito);
+  font-variant-numeric: tabular-nums;
+}
+
+.lista-tecnica__ejemplos span {
+  color: var(--texto);
+  font-weight: 500;
+}
+
+/* ---------- Tabla técnica ---------- */
+.tabla-contenedor {
+  overflow-x: auto;
+  border: 1px solid var(--borde-fuerte);
+  background-color: var(--papel);
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.tabla thead th {
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: left;
+  color: var(--texto);
+  background-color: var(--fondo);
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--borde-fuerte);
+}
+
+.tabla tbody td {
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--borde);
+  color: var(--texto-suave);
+  font-size: 0.88rem;
+  line-height: 1.6;
+  vertical-align: top;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabla tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.tabla tbody td:first-child {
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  color: var(--texto);
+  letter-spacing: 0;
+}
+
+.tabla tbody td .valor-num {
+  color: var(--texto);
+  font-weight: 500;
+}
+
+/* ---------- Ficha técnica de datos ---------- */
+.ficha-tecnica {
+  border: 1px solid var(--borde-fuerte);
+  background-color: var(--papel);
+}
+
+.ficha-tecnica__cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: var(--negro);
+  color: var(--blanco-humo);
+}
+
+.ficha-tecnica__cabecera span {
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ficha-tecnica__cabecera .estado {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--naranja);
+  font-family: var(--fuente-texto);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.ficha-tecnica__cabecera .estado::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background-color: var(--naranja);
+}
+
+.ficha-tecnica__cuerpo {
+  padding: 4px 0;
+}
+
+.ficha-tecnica__fila {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--borde);
+  font-size: 0.85rem;
+}
+
+.ficha-tecnica__fila:last-child {
+  border-bottom: none;
+}
+
+.ficha-tecnica__fila dt {
+  color: var(--grafito);
+}
+
+.ficha-tecnica__fila dd {
+  color: var(--texto);
+  font-weight: 500;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- FAQ (details con divisores) ---------- */
+.faq__lista {
+  border-top: 1px solid var(--borde-fuerte);
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--borde);
+}
+
+.faq__item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 4px;
+  cursor: pointer;
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--texto);
+  list-style: none;
+  transition: color var(--transicion);
+}
+
+.faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq__item summary:hover {
+  color: var(--cian);
+}
+
+.faq__item summary::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  border-right: 1.5px solid var(--texto);
+  border-bottom: 1.5px solid var(--texto);
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform var(--transicion), border-color var(--transicion);
+}
+
+.faq__item[open] summary::after {
+  transform: rotate(-135deg) translateY(-2px);
+}
+
+.faq__cuerpo {
+  padding: 0 4px 20px;
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  max-width: 720px;
+}
+
+.faq__cuerpo code {
+  background-color: var(--papel);
+  border: 1px solid var(--borde);
+  padding: 1px 6px;
+  color: var(--texto);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  background-color: var(--negro);
+  color: var(--texto-sobre-oscuro);
+  padding-block: 56px 28px;
+  border-top: 1px solid var(--negro);
+}
+
+.footer__superior {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 48px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--oscuro-divisor);
+  margin-bottom: 24px;
+}
+
+.footer__descripcion {
+  color: var(--texto-oscuro-suave);
+  font-size: 0.88rem;
+  max-width: 420px;
+  margin-top: 18px;
+  line-height: 1.7;
+}
+
+.footer__bloque {
+  display: flex;
+  gap: 56px;
+}
+
+.footer__titulo {
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  color: var(--blanco-humo);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.footer__enlaces {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer__enlaces a {
+  color: var(--texto-oscuro-suave);
+  font-size: 0.88rem;
+}
+
+.footer__enlaces a:hover {
+  color: var(--cian);
+}
+
+.footer__contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer__contacto a,
+.footer__contacto span {
+  color: var(--texto-oscuro-suave);
+  font-size: 0.88rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.footer__contacto a:hover {
+  color: var(--cian);
+}
+
+.footer__inferior {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: var(--texto-oscuro-suave);
+}
+
+.footer__inferior .marca-nombre {
+  color: var(--blanco-humo);
+  font-family: var(--fuente-titulo);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .navbar__enlaces {
+    position: fixed;
+    inset: 64px 0 0 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background-color: var(--fondo);
+    padding: 12px 24px 28px;
+    border-bottom: 1px solid var(--borde-fuerte);
+    transform: translateY(-110%);
+    transition: transform var(--transicion);
+  }
+
+  .navbar__enlaces.abierto {
+    transform: translateY(0);
+  }
+
+  .navbar__enlaces a {
+    padding: 15px 4px;
+    border-bottom: 1px solid var(--borde);
+  }
+
+  .navbar__toggle {
+    display: flex;
+  }
+
+  .lista-tecnica__fila {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .lista-tecnica__ejemplos {
+    grid-column: 2;
+  }
+
+  .footer__superior {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 560px) {
+  .footer__bloque {
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+}
